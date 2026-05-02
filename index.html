@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Haven</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #F5E6D3;
+  color: #3E2723;
+  scroll-behavior: smooth;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #3E2723;
+  font-weight: bold;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #6D4C41;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero h2 {
+  font-size: 52px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #6D4C41;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #3E2723;
+  transform: scale(1.05);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-top: 50px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 50px;
+}
+
+.card {
+  background: #FFF8F0;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.price {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.about {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  animation: fadeIn 2s ease;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.05);
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);} 
+  to {opacity: 1; transform: translateY(0);} 
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Coffee Haven</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Premium Coffee Experience</h2>
+  <p>Start your day with the perfect cup</p>
+  <button class="btn">Order Now</button>
+</section>
+
+<h2 class="section-title" id="menu">Our Best Seller</h2>
+<section class="products">
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?espresso" />
+    <h3>Espresso</h3>
+    <p class="price">Rp 25.000</p>
+    <button class="btn">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?latte-art" />
+    <h3>Latte</h3>
+    <p class="price">Rp 30.000</p>
+    <button class="btn">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?cappuccino-coffee" />
+    <h3>Cappuccino</h3>
+    <p class="price">Rp 28.000</p>
+    <button class="btn">Add to Cart</button>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <p>
+    Coffee Haven is a modern coffee shop dedicated to delivering high-quality coffee
+    with a cozy and aesthetic atmosphere. We carefully select our beans and craft
+    every cup with passion to give you the best experience.
+  </p>
+</section>
+
+<footer id="contact">
+  <p>© 2026 Coffee Haven | Contact: coffee@haven.com</p>
+</footer>
+
+</body>
+</html>
